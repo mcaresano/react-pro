@@ -59,7 +59,11 @@ export const ShoppingPage = () => {
                </ProductCard>
             ))}
          </div>
-         <div>{<code>{JSON.stringify(shoppingCart, null, 5)}</code>}</div>
+         <div>
+            {Object.keys(shoppingCart).length > 0 && (
+               <code>{JSON.stringify(shoppingCart, null, 5)}</code>
+            )}
+         </div>
       </div>
    );
 };

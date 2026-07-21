@@ -8,7 +8,7 @@ export interface Props {
 }
 
 export const ProductButtons = ({ className, style }: Props) => {
-   const { counter, increaseBy } = useContext(ProductContext);
+   const { increaseBy, counter } = useContext(ProductContext);
    return (
       <div
          className={`${styles.buttonsContainer} ${className || ''}`}

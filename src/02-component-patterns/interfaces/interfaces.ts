@@ -21,4 +21,14 @@ export interface ProductCardHOCProps {
    Title: (props: ProductTitleProps) => JSX.Element;
    Image: (props: ProductImageProps) => JSX.Element;
    Buttons: (props: ProductButtonsProps) => JSX.Element;
+   onChange: () => void;
+}
+
+export interface OnChangeArgs {
+   product: Product;
+   count: number;
+}
+
+export interface ProductInCart extends Product {
+   count: number;
 }
